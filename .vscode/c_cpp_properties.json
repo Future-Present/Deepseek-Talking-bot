@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "ESP-IDF",
+            "compilerPath": "",
+            "compileCommands": [
+                "${config:idf.buildPath}/compile_commands.json"
+            ],
+            "intelliSenseMode": "gcc-x86",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "E:/ESP_IDF/v5.5.5/esp-idf/components/esp_driver_gpio/include",
+                "E:/ESP_IDF/v5.5.5/esp-idf/components/audio/**",
+                "E:/ESP_IDF/v5.5.5/esp-idf/components/LED/**",
+                "E:/ESP_IDF/v5.5.5/esp-idf/components/UART/**",
+                "E:/ESP_IDF/v5.5.5/esp-idf/managed_components/**"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
