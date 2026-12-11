@@ -2,6 +2,7 @@
 #include "esp_log.h"
 #include "nvs_flash.h"
 
+// 请填写自己的热点/WIFI 账户名和密码，要求全英文
 #define STA_SSID "xxx"
 #define STA_PASSWORD "xxxxxx"
 #define AP_SSID "esp_xxx"

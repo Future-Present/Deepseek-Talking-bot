@@ -17,6 +17,7 @@
 #define INTERNET_ASR_URL "https://api.deepseek.com/v1/tools/asr"
 #define INTERNET_CHAT_URL "https://api.deepseek.com/chat/completions"
 #define INTERNET_TTS_URL "https://api.deepseek.com/v1/tools/tts"
+// 请填写自己的 deepseek api
 #define INTERNET_API_KEY "sk-xxxx"
 
 /* ASR 正文需要使用 */
